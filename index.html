@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF4EC" />
+  <meta name="description" content="Mart Sort: Cozy Shelf Match — Organize adorable convenience store shelves, complete rush orders, unlock 6 cozy themes, and play 100+ handcrafted levels offline on Android & Web." />
+  <title>Mart Sort: Cozy Shelf Match — Official Game &amp; Play Store Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cozy Striped Storefront Top Banner -->
+  <div class="awning-ribbon" aria-hidden="true"></div>
+
+  <!-- Tactile Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="Mart Sort Home">
+        <span class="brand-awning-icon" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">MART SORT</span>
+          <span class="brand-sub">Cozy Shelf Match</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#catalog" class="nav-link">20 Items</a>
+        <a href="#themes" class="nav-link">Themes</a>
+        <a href="privacy.html" class="nav-link nav-link-pill">Privacy Policy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="btn-cta btn-nav">Get App</a>
+        <button id="btn-mobile-menu" class="btn-icon mobile-only" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="#2C1E16" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer hidden">
+      <a href="#features" class="drawer-link">Features</a>
+      <a href="#catalog" class="drawer-link">20 Mart Items</a>
+      <a href="#themes" class="drawer-link">6 Store Themes</a>
+      <a href="privacy.html" class="drawer-link">Privacy Policy</a>
+      <a href="terms.html" class="drawer-link">Terms &amp; Support</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         HERO SECTION + INTERACTIVE LIVE PHONE CABINET MOCKUP
+         =================================================================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            100% OFFLINE • ANDROID &amp; WEB PUZZLE
+          </div>
+          <h1 class="hero-title">
+            Stock the Shelves.<br />
+            <span class="title-accent">Match in Threes.</span>
+          </h1>
+          <p class="hero-desc">
+            Step behind the counter of the coziest neighborhood konbini. Drag &amp; sort adorable snacks, fulfill Customer Rush Orders, unlock wooden crate shelves, and hit glowing <strong>x5 Fever</strong> combos!
+          </p>
+
+          <div id="download" class="hero-cta-row">
+            <a href="#preview-stage" class="btn-cta btn-hero">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 3.5L19 12L5 20.5V3.5Z" fill="#FFFFFF" stroke="#2C1E16" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+              Google Play Coming Soon
+            </a>
+            <a href="privacy.html" class="btn-secondary btn-hero-sec">
+              Privacy Policy &amp; Safety →
+            </a>
+          </div>
+
+          <div class="hero-stats-strip">
+            <div class="hero-stat-pill">
+              <strong class="tabular">100+</strong>
+              <span>Handcrafted Levels</span>
+            </div>
+            <div class="hero-stat-pill">
+              <strong class="tabular">20</strong>
+              <span>Vector Snacks</span>
+            </div>
+            <div class="hero-stat-pill">
+              <strong class="tabular">6</strong>
+              <span>Cozy Store Themes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Tactile Phone Showcase -->
+        <div id="preview-stage" class="hero-phone-wrap">
+          <div id="hero-phone" class="phone-frame" data-theme="konbini">
+            <div class="phone-notch" aria-hidden="true"></div>
+
+            <div class="phone-hud">
+              <span class="mini-pill tabular">LV. 12</span>
+              <span class="mini-pill mini-pill-fever">x5 FEVER 2X!</span>
+              <span class="mini-pill tabular">🪙 480</span>
+            </div>
+
+            <div id="hero-order-ticket" class="mini-order-ticket">
+              <span id="hero-order-icon" class="mini-order-icon" aria-hidden="true"></span>
+              <span class="mini-order-copy">
+                <small>RUSH ORDER</small>
+                <strong id="hero-order-name">Matcha Boba</strong>
+              </span>
+              <span class="mini-order-reward tabular">+30 COINS</span>
+            </div>
+
+            <div class="mini-cabinet-wrap">
+              <div class="mini-awning" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div id="hero-cabinet" class="mini-cabinet"></div>
+            </div>
+
+            <div class="phone-theme-pills" aria-label="Try Store Theme">
+              <button type="button" class="theme-chip is-active" data-hero-theme="konbini">Konbini</button>
+              <button type="button" class="theme-chip" data-hero-theme="bakery">Bakery</button>
+              <button type="button" class="theme-chip" data-hero-theme="matcha">Matcha</button>
+              <button type="button" class="theme-chip" data-hero-theme="nightmarket">Night</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CORE GAMEPLAY & RETENTION FEATURES
+         =================================================================== -->
+    <section id="features" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">WHY PLAYERS LOVE IT</span>
+          <h2 class="section-title">Cozy Tactile Puzzle Perfection</h2>
+          <p class="section-sub">Crafted for crisp 60fps touch drag-and-drop, ASMR wooden shelf audio, and zero clutter.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="tactile-card">
+            <div class="feature-badge pill-orange">CORE LOOP</div>
+            <h3>3-Item Shelf Matching</h3>
+            <p>Drag or tap products across layered wooden cubbies. Line up 3 identical items in any shelf to clear them with sparkles and reveal deep layers behind.</p>
+          </article>
+
+          <article class="tactile-card">
+            <div class="feature-badge pill-gold">BONUS COINS</div>
+            <h3>Customer Rush Orders</h3>
+            <p>A live Rush Order ticket sits above your counter. Prioritize matching the requested snack to earn instant <strong>+30+ bonus coins</strong>.</p>
+          </article>
+
+          <article class="tactile-card">
+            <div class="feature-badge pill-rose">COMBO FEVER</div>
+            <h3>x5 Fever 2X Score &amp; Glow</h3>
+            <p>Chain quick matches before the Combo meter runs down to ignite <strong>x5 Fever</strong> — lighting up the wooden cabinet and doubling every match score.</p>
+          </article>
+
+          <article class="tactile-card">
+            <div class="feature-badge pill-green">DAILY LOOP</div>
+            <h3>Shift Quests &amp; 7-Day Streak</h3>
+            <p>Complete 3 daily Shift Goals, claim 7-Day Streak gifts, and open Star Chests every 15 stars for free coins and Mystery Crates.</p>
+          </article>
+
+          <article class="tactile-card">
+            <div class="feature-badge pill-blue">TACTICAL</div>
+            <h3>4 Smart Boosters &amp; Crates</h3>
+            <p>Use Undo, Magnet, Freeze Clock (20s), and Shelf Shuffle when locked wooden crates block your cubbies on Level 6+.</p>
+          </article>
+
+          <article class="tactile-card">
+            <div class="feature-badge pill-gold">ASMR AUDIO</div>
+            <h3>Zero-Bloat Offline Play</h3>
+            <p>Procedural Web Audio pops, cozy lo-fi chord loops, and crisp vector artwork mean instant load times anywhere — no Wi-Fi required.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         INTERACTIVE 20-ITEM WOODEN SHELF CATALOG
+         =================================================================== -->
+    <section id="catalog" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">CONVENIENCE STORE STOCK</span>
+          <h2 class="section-title">All 20 Handcrafted Mart Products</h2>
+          <p class="section-sub">Click or tap any item on the wooden shelf below to inspect its unlock level and details.</p>
+        </div>
+
+        <div class="catalog-shelf-card">
+          <div class="catalog-awning" aria-hidden="true"></div>
+          <div id="catalog-grid" class="catalog-grid"></div>
+          <div class="catalog-ledge" aria-hidden="true"></div>
+
+          <div id="catalog-inspector" class="catalog-inspector">
+            <div id="inspector-icon" class="inspector-icon"></div>
+            <div class="inspector-copy">
+              <strong id="inspector-name">Strawberry Milk</strong>
+              <span id="inspector-meta">Unlocked at Level 1 • Tap any snack above to preview</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6 COLLECTIBLE STORE THEMES SHOWCASE
+         =================================================================== -->
+    <section id="themes" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">CUSTOMIZE YOUR MART</span>
+          <h2 class="section-title">6 Cozy Storefront Themes</h2>
+          <p class="section-sub">Earn coins from levels and Rush Orders to unlock new wooden cabinets, lighting, and storefronts.</p>
+        </div>
+
+        <div id="themes-showcase-grid" class="themes-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         GOOGLE PLAY STORE & SUPPORT FAQ
+         =================================================================== -->
+    <section id="faq" class="section-block section-alt">
+      <div class="container narrow-container">
+        <div class="section-head">
+          <span class="section-kicker">PLAYER SUPPORT &amp; PLAY CONSOLE INFO</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does Mart Sort require an internet connection or login?</summary>
+            <p>No! Mart Sort: Cozy Shelf Match runs 100% offline. No account signup, email, or password is required to play all 100+ levels.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where is my level progress, coins, and theme collection saved?</summary>
+            <p>Your progress, stars, coins, upgrades, and boosters are stored locally on your own device. You can wipe your local save anytime from the Pause menu (&ldquo;Reset Save Data&rdquo;) or Android App Settings.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where can I read the Privacy Policy for Google Play Store?</summary>
+            <p>Our full Play Console compliant Privacy Policy is hosted at <a href="privacy.html" class="inline-link">privacy.html</a> and linked in the footer of every page on this site.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I contact support or report a bug?</summary>
+            <p>Reach out anytime via our support email <a href="mailto:support@martsortgame.com" class="inline-link">support@martsortgame.com</a> or visit our <a href="terms.html" class="inline-link">Terms &amp; Support</a> page.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       COZY STOREFRONT FOOTER (PLAY CONSOLE COMPLIANCE LINKS)
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-lockup">
+          <span class="brand-awning-icon" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">MART SORT</span>
+            <span class="brand-sub">Package: com.november.martsort</span>
+          </span>
+        </div>
+        <p class="footer-note">Cozy convenience store match-3 puzzle built for mobile touch &amp; peaceful breaks.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <strong>Legal &amp; Play Console</strong>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:support@martsortgame.com">Developer Contact</a>
+      </div>
+
+      <div class="footer-links-col">
+        <strong>Explore</strong>
+        <a href="#features">Game Features</a>
+        <a href="#catalog">20 Mart Items</a>
+        <a href="#themes">Store Themes</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Mart Sort: Cozy Shelf Match. All rights reserved.</span>
+      <span class="tabular">App ID: com.november.martsort • v1.0.0</span>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
