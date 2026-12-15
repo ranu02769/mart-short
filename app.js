@@ -1,5 +1,55 @@
-import { PRODUCT_CATALOG } from './assets/tokens.js';
-import { getItemSvg } from './assets/itemsArt.js';
+async function loadFirstModule(candidates) {
+  for (const url of candidates) {
+    try {
+      return await import(url);
+    } catch (_) {
+      // Try next path candidate (supports assets/, root ./, or asset/)
+    }
+  }
+  throw new Error(`Unable to load module from ${candidates.join(', ')}`);
+}
+
+// Resilient asset image fallback if GitHub upload placed files in root ./ or asset/ instead of assets/
+document.querySelectorAll('img[data-asset-file]').forEach((img) => {
+  const file = img.dataset.assetFile;
+  const candidates = [`assets/${file}`, `./${file}`, `asset/${file}`];
+  let idx = 0;
+
+  const tryNext = () => {
+    idx += 1;
+    if (idx < candidates.length) {
+      img.src = candidates[idx];
+      return;
+    }
+    // Clean visual fallback so broken alt-text never appears
+    if (img.classList.contains('feature-banner-img')) {
+      const box = img.parentElement;
+      if (box) {
+        box.innerHTML = `
+          <div style="padding:28px 20px;background:linear-gradient(135deg,#FAF4EC,#FDE68A);text-align:center;">
+            <div style="font-size:22px;font-weight:900;color:#2C1E16;">MART SORT: COZY SHELF MATCH</div>
+            <div style="font-size:13px;font-weight:800;color:#755C4B;margin-top:4px;">100+ Levels • 20 Snacks • 6 Store Themes</div>
+          </div>
+        `;
+      }
+    } else {
+      const badge = document.createElement('span');
+      badge.className = 'brand-awning-icon';
+      badge.setAttribute('aria-hidden', 'true');
+      img.replaceWith(badge);
+    }
+  };
+
+  img.addEventListener('error', tryNext);
+  if (img.complete && img.naturalWidth === 0) {
+    tryNext();
+  }
+});
+
+const [{ PRODUCT_CATALOG }, { getItemSvg }] = await Promise.all([
+  loadFirstModule(['./assets/tokens.js', './tokens.js', './asset/tokens.js']),
+  loadFirstModule(['./assets/itemsArt.js', './itemsArt.js', './asset/itemsArt.js']),
+]);
 
 const THEMES_DATA = [
   {
@@ -141,7 +191,6 @@ function checkHeroCubbyMatch(cIdx) {
     }
     updateHeroRushBanner(matchedId);
 
-    // Pop animation before clearing
     const cubbyEl = heroCabinet?.children[cIdx];
     cubbyEl?.classList.add('is-matching');
     setTimeout(() => {
@@ -172,7 +221,6 @@ function handleHeroSlotTap(cIdx, sIdx) {
     return;
   }
 
-  // Move selected item to empty slot
   const movingItem = demoCubbies[demoSelected.c][demoSelected.s];
   demoCubbies[demoSelected.c][demoSelected.s] = null;
   demoCubbies[cIdx][sIdx] = movingItem;
