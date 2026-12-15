@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FAF4EC" />
-  <meta name="description" content="Official Privacy Policy for Mart Sort: Cozy Shelf Match (com.november.martsort) on Google Play and Web." />
+  <meta name="description" content="Official Privacy Policy for Mart Sort: Cozy Shelf Match (com.november.martsort) by NovaByte Lab on Google Play and Web." />
+  <link rel="icon" type="image/png" href="assets/app-icon-512x512.png" />
   <title>Privacy Policy — Mart Sort: Cozy Shelf Match</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -54,7 +55,7 @@
           <div class="pill-badge">GOOGLE PLAY DATA SAFETY VERIFIED</div>
           <h1>Privacy Policy</h1>
           <p class="legal-meta">
-            <strong>Effective Date:</strong> November 27, 2026 &nbsp;•&nbsp;
+            <strong>Effective Date:</strong> December 15, 2026 &nbsp;•&nbsp;
             <strong>App Name:</strong> Mart Sort: Cozy Shelf Match &nbsp;•&nbsp;
             <strong>Package ID:</strong> <code>com.november.martsort</code>
           </p>
@@ -99,7 +100,8 @@
           <p>The Android build of Mart Sort requests only minimal, standard system capabilities:</p>
           <ul>
             <li><strong>Vibration (<code>android.permission.VIBRATE</code>):</strong> Used strictly to deliver optional short tactile haptics during item pickup, triple matches, Fever mode, and crate unlocks (follows your SFX toggle).</li>
-            <li><strong>Network Access (<code>android.permission.INTERNET</code>):</strong> Standard Capacitor WebView capability; optional for future portal or ad SDK integrations if enabled. Core gameplay works fully offline.</li>
+            <li><strong>Network Access (<code>android.permission.INTERNET</code>):</strong> Used to load optional Google AdMob ads cleanly and deliver Google UMP consent dialogs when required. Core gameplay works fully offline.</li>
+            <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used strictly by Google Mobile Ads SDK (AdMob) for ad serving, frequency capping, fraud prevention, and consent-compliant analytics.</li>
           </ul>
           <p>We do <strong>not</strong> access your camera, microphone, contacts, SMS, call logs, or GPS location.</p>
         </section>
@@ -107,10 +109,10 @@
         <section id="third-party" class="legal-section">
           <h2>4. Advertising &amp; Third-Party Services</h2>
           <p>
-            <strong>Standalone / Offline Mobile Build:</strong> In the standalone offline release, rewarded booster previews run using the local in-app simulation overlay without transmitting user profiles to external ad networks.
+            <strong>Google AdMob (Android Release):</strong> Our Android Google Play release integrates the official Google Mobile Ads SDK (<strong>AdMob</strong>) and Google User Messaging Platform (<strong>UMP</strong>) consent SDK to display optional rewarded ads, adaptive banners, and occasional level transitions.
           </p>
           <p>
-            <strong>When Ad or Portal SDKs Are Enabled:</strong> If you play via a distribution build or portal integration that enables third-party monetization SDKs (such as <strong>Google AdMob</strong> on Android, or <strong>CrazyGames</strong> / <strong>GameDistribution</strong> on web portals), those partners may automatically process limited technical signals (such as Advertising ID, IP-derived country/region, device type, crash diagnostics, and ad interaction events) solely to serve and measure ads in compliance with their own privacy policies:
+            When ad SDKs are active, Google AdMob (or web portal partners such as CrazyGames / GameDistribution when playing on web portals) may automatically process limited technical signals such as Android Advertising ID, IP-derived country/region, device type, crash diagnostics, and ad interaction events solely to serve and measure ads in compliance with their own privacy policies:
           </p>
           <ul>
             <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="inline-link">Google Privacy &amp; Terms (AdMob / Google Play)</a></li>
@@ -147,7 +149,7 @@
             If you have any questions, privacy requests, or data-deletion inquiries regarding <strong>Mart Sort: Cozy Shelf Match</strong>, please contact the developer:
           </p>
           <div class="contact-box">
-            <div><strong>Developer / Studio:</strong> November Project</div>
+            <div><strong>Developer / Studio:</strong> NovaByte Lab</div>
             <div><strong>App Package ID:</strong> <code>com.november.martsort</code></div>
             <div><strong>Support Email:</strong> <a href="mailto:support@martsortgame.com" class="inline-link">support@martsortgame.com</a></div>
             <div><strong>Website:</strong> <a href="index.html" class="inline-link">Mart Sort Official Page</a></div>
@@ -159,11 +161,12 @@
 
   <footer class="site-footer">
     <div class="container footer-bottom">
-      <span>&copy; 2026 Mart Sort: Cozy Shelf Match. All rights reserved.</span>
+      <span>&copy; 2026 NovaByte Lab — Mart Sort: Cozy Shelf Match. All rights reserved.</span>
       <div class="footer-inline-links">
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms &amp; Support</a>
+        <a href="app-ads.txt">app-ads.txt</a>
       </div>
     </div>
   </footer>
